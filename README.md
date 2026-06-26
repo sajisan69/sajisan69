@@ -1,7 +1,7 @@
 ![Profile visit badge](https://komarev.com/ghpvc/?username=md-habibullah-99&style=flat-square)
 ## Hi there 👋 I'm Sabbir Ahmed Jisan
 ---
-![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=1f6feb&size=40&center=true&vCenter=true&width=800&lines=Hi+👋,+I'm+Md+Jisan;Aspiring+Software+Developer;Web+Developer;Problem+Solver;Competitive+Programmer)
+![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=1f6feb&size=40&center=true&vCenter=true&width=800&lines=Hi+👋,+I'm+Sabbir+Ahmed+Jisan;Aspiring+Software+Developer;Web+Developer;Problem+Solver;Competitive+Programmer)
 
 ---
 
