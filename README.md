@@ -1,1 +1,1 @@
-<img src="./banner.svg" width="100%" alt="I make it work, then I make it better. Tools: VS Code, PyCharm, IntelliJ IDEA, Code::Blocks, Codeforces, emu8086, Claude, GitHub." />
+<img src="./banner.svg" width="100%" alt="I write the code, I make it work, I fix the bugs, then I make it better. Tools: VS Code, PyCharm, IntelliJ IDEA, WebStorm, Android Studio, Code::Blocks, Codeforces, XAMPP, Antigravity, Google Colab, Postman, Supabase, Cursor, Claude, Google Chrome, Arc, Discord, GitHub." />
